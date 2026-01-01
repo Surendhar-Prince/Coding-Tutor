@@ -1,0 +1,79 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 30px;
+  background-color: #2d2d2d;
+  border-bottom: 1px solid #3e3e42;
+  padding: 0;
+  font-size: 13px;
+  user-select: none;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.navbar-divider {
+  width: 1px;
+  height: 20px;
+  background-color: #3e3e42;
+  margin: 0 8px;
+}
+
+.nav-view-button {
+  background: none;
+  border: none;
+  color: #cccccc;
+  padding: 0 12px;
+  height: 100%;
+  cursor: pointer;
+  font-size: 13px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s;
+}
+
+.nav-view-button:hover {
+  color: #ffffff;
+}
+
+.nav-view-button.active {
+  color: #007acc;
+  border-bottom-color: #007acc;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-right: 12px;
+  height: 100%;
+}
+
+.ai-tutor-button {
+  background-color: #007acc;
+  color: white;
+  border: none;
+  padding: 4px 12px;
+  font-size: 13px;
+  cursor: pointer;
+  border-radius: 3px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.ai-tutor-button:hover {
+  background-color: #1177bb;
+}
+
+.ai-tutor-button.active {
+  background-color: #005a9e;
+}
+
+.ai-tutor-button:focus {
+  outline: 2px solid #007acc;
+  outline-offset: 2px;
+}
+
